@@ -69,15 +69,15 @@ Phase use:
 
 Primary 2026-06-30 QKV docset read:
 
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0001_gpt.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0002.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0003.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0004.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0010_claude_sonnet_5_first_prompt.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0011.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0020_hydrahead_check.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0021_explaining_attention_with_program_synthesis_check.md`
-- `/home/home/p/g/j/jido_brainstorm/nshkrdotcom/docs/20260630/qkv/0030_overcomplete_training_qkv.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0001_gpt.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0002.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0003.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0004.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0010_claude_sonnet_5_first_prompt.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0011.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0020_hydrahead_check.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0021_explaining_attention_with_program_synthesis_check.md`
+- `../brainstorms/nshkrdotcom/docs/20260630/qkv/0030_overcomplete_training_qkv.md`
 
 Design takeaways for E004:
 

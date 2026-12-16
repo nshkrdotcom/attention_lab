@@ -1,7 +1,7 @@
 # QC Report: Tier-1 Probe Schema Refinement
 
 - Date: 2026-07-02
-- Working directory: `/home/home/p/g/n/learning/attention_lab`
+- Working directory: `../learning/attention_lab`
 - Base commit before this remediation: `9bdf0f7b6e25f577688be7537da546ee11b45317`
 - Scope: claim-gate schema refinement, confirmatory built-in task-suite regeneration enforcement, documentation/status updates, and Tier-1 artifact regeneration.
 

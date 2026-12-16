@@ -1,7 +1,7 @@
 # QC Report: Tier-1 Probe Gate Scope Docs Check
 
 - Date: 2026-07-02
-- Working directory: `/home/home/p/g/n/learning/attention_lab`
+- Working directory: `../learning/attention_lab`
 - Base commit before this check: `252def739487d78ed13fbdd3b1abc7c27b3ce1bf`
 - Scope: root Markdown review, gate-scope documentation, machine-readable `overall_gate_aggregation`, `highest_status` semantics, and Tier-1 artifact regeneration.
 
